@@ -1,0 +1,1 @@
+Wherever possible values are sidereal.
